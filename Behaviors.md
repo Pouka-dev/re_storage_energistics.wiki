@@ -30,6 +30,6 @@ Required Power:
 Both power-per-item and power-per-chunk are configurable.
 
 ### Copy/Paste
-Settings can be copy/pasted to set the filters of an [Interface](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Entities#network-interface), or the readonly state of [storage chests](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Entities#storage-chests)
+Settings can be copy/pasted to set the filters of an [Interface](https://github.com/Pouka-dev/FactorioStorageEnergistics/wiki/Entities#network-interface), or the readonly state of [storage chests](https://github.com/Pouka-dev/FactorioStorageEnergistics/wiki/Entities#storage-chests)
 
 Copying from an assembly machine will set the exact recipe amounts.
