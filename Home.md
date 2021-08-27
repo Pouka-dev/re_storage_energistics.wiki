@@ -19,11 +19,11 @@ Items can be provided to, or requested from, the logistics network via purpose-m
 [Mod Portal Link](https://mods.factorio.com/mod/storage_energistics)
 
 ## Sections
-[Items](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Items)
+[Items](https://github.com/Pouka-dev/FactorioStorageEnergistics/wiki/Items)
 
-[Entities](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Entities)
+[Entities](https://github.com/Pouka-dev/FactorioStorageEnergistics/wiki/Entities)
 
-[Behaviors](https://github.com/Nividica/FactorioStorageEnergistics/wiki/Behaviors)
+[Behaviors](https://github.com/Pouka-dev/FactorioStorageEnergistics/wiki/Behaviors)
 
 ## Hotkeys
 N: Show/Hide the storage network overview window.
