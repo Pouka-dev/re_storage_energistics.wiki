@@ -1,5 +1,5 @@
 # Storage Energistics, A Factorio Mod
-forked from Nividica/FactorioStorageEnergistics
+forked from [Nividica/FactorioStorageEnergistics](https://github.com/Nividica/FactorioStorageEnergistics)
 ##### Digitally transfer items via the circuit network!
 ![](https://i.imgur.com/CLhfsdH.png)
 ## About
