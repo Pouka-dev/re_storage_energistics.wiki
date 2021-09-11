@@ -17,7 +17,7 @@ Items can be provided to, or requested from, the logistics network via purpose-m
 
 [Factorio Forum Link](https://forums.factorio.com/viewtopic.php?f=190&t=61160)
 
-[Mod Portal Link](https://mods.factorio.com/mod/storage_energistics)
+[Mod Portal Link](https://mods.factorio.com/mod/re_storage_energistics)
 
 ## Sections
 [Items](https://github.com/Pouka-dev/FactorioStorageEnergistics/wiki/Items)
